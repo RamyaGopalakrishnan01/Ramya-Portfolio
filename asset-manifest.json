@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Ramya-Portfolio/static/css/main.f098ebdc.css",
+    "main.js": "/Ramya-Portfolio/static/js/main.8eb7e2d6.js",
+    "index.html": "/Ramya-Portfolio/index.html",
+    "main.f098ebdc.css.map": "/Ramya-Portfolio/static/css/main.f098ebdc.css.map",
+    "main.8eb7e2d6.js.map": "/Ramya-Portfolio/static/js/main.8eb7e2d6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f098ebdc.css",
+    "static/js/main.8eb7e2d6.js"
+  ]
+}
