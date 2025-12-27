@@ -1,0 +1,48 @@
+/* src/components/Background.css */
+.background {
+  position: fixed;
+  inset: 0;
+  background: #0f0f1a;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.grid-layer {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#6b5cff33 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Floating nodes */
+.floating-node {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: #8f85ff;
+  border-radius: 50%;
+  opacity: 0.35;
+  animation: floatUp linear infinite;
+}
+
+/* Randomize nodes */
+.floating-node:nth-child(n) {
+  left: calc(100% * var(--x));
+  animation-duration: calc(20s + var(--d));
+}
+
+/* Keyframes */
+@keyframes floatUp {
+  from {
+    transform: translateY(100vh);
+  }
+  to {
+    transform: translateY(-20vh);
+  }
+}
+
+/* JS-free randomization */
+.floating-node {
+  --x: calc(random() * 1);
+  --d: calc(random() * 20s);
+}

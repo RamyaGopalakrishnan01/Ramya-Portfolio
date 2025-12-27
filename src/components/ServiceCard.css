@@ -1,0 +1,8 @@
+/* src/components/ServiceCard.css */
+.service-card {
+  background: #1b1b33;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+}

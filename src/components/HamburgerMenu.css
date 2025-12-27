@@ -1,0 +1,35 @@
+/* src/components/HamburgerMenu.css */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: -280px;
+  width: 260px;
+  height: 100vh;
+  background: #151528;
+  padding: 80px 20px;
+  transition: left 0.3s ease;
+  z-index: 100;
+}
+
+.menu-overlay.open {
+  left: 0;
+}
+
+.menu-overlay ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-overlay li,
+.menu-overlay a {
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.menu-overlay li:hover,
+.menu-overlay a:hover {
+  color: #8f85ff;
+}

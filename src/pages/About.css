@@ -1,0 +1,55 @@
+.about-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 120px 20px;
+  color: #ffffff;
+}
+
+.about-page h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about-intro {
+  max-width: 720px;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+.perks-title {
+  margin-top: 50px;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #8f85ff;
+}
+
+/* PERKS */
+.perks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.perk-card {
+  background: #1b1b33;
+  padding: 14px 22px;
+  border-radius: 999px; /* OVAL */
+  font-size: 14.5px;
+  line-height: 1.6;
+  transition: all 0.25s ease;
+  cursor: default;
+}
+
+/* SKY-BLUE HOVER */
+.perk-card:hover {
+  background: #5ecbff;
+  color: #000;
+  transform: translateX(6px);
+}
+
+.about-footer {
+  margin-top: 40px;
+  opacity: 0.85;
+  max-width: 700px;
+}

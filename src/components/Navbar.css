@@ -1,0 +1,27 @@
+/* src/components/Navbar.css */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: rgba(15, 15, 26, 0.9);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  z-index: 200;
+}
+
+.hamburger {
+  font-size: 22px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.brand {
+  margin-left: 20px;
+  color: #8f85ff;
+  font-weight: 600;
+}
